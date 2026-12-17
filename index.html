@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DZ | Цифрлық шешімдер</title>
+<meta name="description" content="Той сайты, видео, презентация, дипломға көмек, сайт пен бот, дизайн, аударма, Excel — бір терезеден.">
+<meta property="og:title" content="DZ | Цифрлық шешімдер">
+<meta property="og:description" content="Той сайтынан бизнес ботқа дейін — бір терезеден. WhatsApp: +7 707 042 28 55">
+<meta property="og:image" content="img/cover.jpg">
+<meta name="theme-color" content="#0B1226">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B1226;--card:#16224A;--line:#2A3A6E;--ink:#F3F1EA;--body:#BFC9E6;--muted:#8E98B8;--gold:#D4A951;--cyan:#38BDF8;--wa:#25D366}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--navy);color:var(--ink);font-family:Montserrat,Arial,sans-serif;line-height:1.5;overflow-x:hidden;padding-bottom:96px}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:64px 0;position:relative}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.22em;color:var(--gold);text-transform:uppercase}
+h2{font-size:clamp(28px,7vw,46px);font-weight:800;line-height:1.1;margin:10px 0 0}
+.lead{font-size:17px;color:var(--body);margin-top:14px}
+
+/* Hero */
+.hero{min-height:min(100svh,920px);display:flex;align-items:flex-end;padding:0 0 48px;overflow:hidden}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.08);animation:kb 8s ease-out forwards}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,14,32,.55) 0%,rgba(9,14,32,.82) 50%,#0B1226 100%)}
+.hero .wrap{position:relative;z-index:1}
+.logo{display:inline-block;font-weight:800;font-size:22px;color:var(--gold);border:2px solid var(--gold);border-radius:12px;padding:2px 12px}
+.hero h1{font-size:clamp(40px,12vw,84px);font-weight:800;line-height:1;margin-top:22px}
+.hero h1 span{display:block;color:var(--cyan)}
+.hero .lead{font-size:18px;max-width:560px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{font-size:14px;font-weight:600;background:rgba(22,34,74,.85);border:1px solid var(--line);padding:7px 14px;border-radius:999px}
+.phones{display:flex;gap:14px;margin-top:30px}
+.phone{flex:1;max-width:200px;border:8px solid #05070F;border-radius:30px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.55);background:#05070F}
+.phone:nth-child(2){margin-top:28px}
+.scroll{margin-top:28px;font-size:13px;color:var(--muted);letter-spacing:.1em}
+@keyframes kb{to{transform:scale(1)}}
+
+/* Қадамдар */
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px}
+.step b{display:block;font-size:30px;font-weight:800;color:var(--gold)}
+.step h3{font-size:18px;margin-top:4px}
+.step p{font-size:14px;color:var(--body);margin-top:6px}
+.step.last{border-color:var(--gold)}
+
+/* Қызмет */
+.svc .photo{height:220px;border-radius:24px;overflow:hidden;position:relative;margin-bottom:22px}
+.svc .photo img{width:100%;height:100%;object-fit:cover}
+.svc .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(11,18,38,.9))}
+.svc .photo .tag{position:absolute;left:16px;bottom:14px;z-index:1;font-size:13px;font-weight:700;letter-spacing:.18em;color:var(--gold)}
+.ba{display:grid;gap:12px;margin-top:20px}
+.box{border-radius:18px;padding:16px 18px}
+.box .pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;padding:4px 12px;border-radius:999px}
+.box p{font-size:15.5px;margin-top:10px}
+.before{background:#121831;border:1px solid #262D4C}
+.before .pill{background:#262D4C;color:var(--body)}
+.before p{color:#8C95B3}
+.after{background:var(--card);border:1px solid var(--gold);box-shadow:0 0 30px rgba(212,169,81,.18)}
+.after .pill{background:var(--gold);color:#14213D}
+.after p{color:var(--body)}
+.note{font-size:14px;color:var(--muted);margin-top:14px}
+.shot{margin-top:22px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.5);background:#F8FAFC}
+.shot .bar{height:26px;background:#E2E8F0;display:flex;align-items:center;gap:6px;padding:0 12px}
+.shot .bar i{width:9px;height:9px;border-radius:50%;background:#EF4444}
+.shot .bar i:nth-child(2){background:#F59E0B}.shot .bar i:nth-child(3){background:#22C55E}
+.cap{font-size:13px;color:var(--muted);margin-top:8px}
+.cap b{color:var(--gold);font-weight:600}
+
+/* Видео макеті */
+.vphone{width:220px;height:440px;margin:24px auto 0;border:8px solid #05070F;border-radius:34px;background:linear-gradient(165deg,#6D28D9,#DB2777);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;position:relative;box-shadow:0 20px 50px rgba(0,0,0,.55)}
+.play{width:76px;height:76px;border-radius:50%;border:2px solid #FFF;background:rgba(255,255,255,.2);display:grid;place-items:center}
+.play::after{content:"";border-left:22px solid #FFF;border-top:13px solid transparent;border-bottom:13px solid transparent;margin-left:6px}
+.vphone b{font-size:24px;text-align:center;line-height:1.15}
+.vphone small{font-size:13px;color:#FDE7F3}
+.vphone .tl{position:absolute;left:18px;right:18px;bottom:22px;height:5px;border-radius:3px;background:rgba(255,255,255,.35)}
+.vphone .tl::after{content:"";position:absolute;left:0;top:0;bottom:0;width:60%;border-radius:3px;background:#FFF;animation:play 6s linear infinite}
+@keyframes play{from{width:0}to{width:100%}}
+
+/* Диплом */
+.packs{display:grid;gap:12px;margin-top:24px}
+.pack{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.pack.best{border-color:var(--gold);box-shadow:0 0 30px rgba(212,169,81,.18)}
+.pack h3{font-size:20px}
+.pack ul{margin:10px 0 0 20px;color:var(--body);font-size:15px}
+.honest{margin-top:16px;background:#1B2550;border-left:5px solid var(--gold);border-radius:12px;padding:14px 16px;font-weight:600;font-size:15px}
+
+/* Тізімдер */
+.list{display:grid;gap:10px;margin-top:22px}
+.li{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:15px;color:var(--body)}
+.li span{flex:none;width:28px;height:28px;border-radius:50%;background:var(--gold);color:#14213D;font-weight:800;display:grid;place-items:center;font-size:14px}
+
+/* Портфолио */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+.grid .wide{grid-column:span 2}
+.tile{border-radius:16px;overflow:hidden;border:1px solid var(--line);position:relative}
+.tile img{width:100%;height:100%;object-fit:cover}
+.tile em{position:absolute;left:10px;bottom:10px;font-style:normal;font-size:12px;font-weight:700;background:rgba(11,18,38,.9);padding:5px 10px;border-radius:999px}
+
+/* GitHub жобалары */
+.gh-head{display:flex;align-items:center;gap:12px;margin-top:14px;flex-wrap:wrap}
+.gh-head a{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;background:#16224A;border:1px solid var(--line);padding:8px 14px;border-radius:999px}
+.gh-head svg{width:18px;height:18px}
+.repos{display:grid;gap:14px;margin-top:22px}
+.repo{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.repo .thumb{aspect-ratio:16/9;overflow:hidden;background:#0E1530}
+.repo .thumb img{width:100%;height:100%;object-fit:cover;object-position:top}
+.repo .body{padding:16px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.repo h3{font-size:18px;word-break:break-word}
+.repo p{font-size:14.5px;color:var(--body)}
+.repo .meta{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:auto}
+.repo .meta i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle}
+.repo .links{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.repo .links a{font-size:13px;font-weight:700;padding:8px 14px;border-radius:999px;border:1px solid var(--line)}
+.repo .links a.live{background:var(--gold);color:#14213D;border-color:var(--gold)}
+.gh-src{font-size:12px;color:var(--muted);margin-top:12px}
+
+/* Сапа (ашық) */
+.light{background:linear-gradient(160deg,#F6F2E8,#EDE6D6);color:#14213D}
+.light .lead{color:#4A5568}
+.light .li{background:#FFFDF7;border-color:#E3D8BD;color:#14213D}
+.light .eyebrow{color:#8A6A2F}
+.quote{font-style:italic;font-weight:600;color:#8A6A2F;margin-top:20px;font-size:17px}
+
+/* Байланыс */
+.contact{text-align:center}
+.big{font-size:clamp(30px,9vw,56px);font-weight:800;margin-top:18px;letter-spacing:.02em}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--wa);color:#05230F;font-weight:800;font-size:17px;padding:16px 28px;border-radius:999px;margin-top:22px;box-shadow:0 10px 30px rgba(37,211,102,.35)}
+.btn svg{width:22px;height:22px}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 0 10px}
+
+/* Төменгі тұрақты батырма */
+.sticky{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:10;display:flex;justify-content:center;transition:transform .3s,opacity .3s}
+.sticky a{width:100%;max-width:480px;justify-content:center;margin:0}
+.sticky.hide{transform:translateY(130%);opacity:0}
+
+/* Пайда болу */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero .bg{animation:none;transform:none}.vphone .tl::after{animation:none}}
+
+/* Үлкен экран */
+@media (min-width:860px){
+  .steps{grid-template-columns:repeat(4,1fr)}
+  .svc .inner{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+  .svc .photo{height:300px}
+  .ba{grid-template-columns:1fr 1fr}
+  .packs{grid-template-columns:repeat(3,1fr)}
+  .list{grid-template-columns:1fr 1fr}
+  .grid{grid-template-columns:repeat(4,1fr)}
+  .repos{grid-template-columns:repeat(2,1fr)}
+  .sticky{display:none}
+  body{padding-bottom:0}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="bg" src="img/cover.jpg" alt="">
+  <div class="wrap">
+    <span class="logo">DZ</span>
+    <h1>Цифрлық<span>шешімдер</span></h1>
+    <p class="lead">Той сайтынан бизнес ботқа дейін, бір терезеден. Әр жұмысты өз маманы жасайды, сізге берер алдында сапа бөлімі тексереді.</p>
+    <div class="chips"><span class="chip">💍 Той сайты</span><span class="chip">🎬 Видео</span><span class="chip">📊 Презентация</span><span class="chip">🎓 Дипломға көмек</span><span class="chip">💻 Сайт пен бот</span><span class="chip">🤖 ЖИ көмекші</span><span class="chip">🎨 Дизайн</span><span class="chip">🌐 Аударма</span><span class="chip">📈 Excel</span></div>
+    <div class="phones"><div class="phone"><img src="img/qazaqy.jpg" alt="«Қазақы» той сайты телефонда"></div><div class="phone"><img src="img/klassika.jpg" alt="«Классика-алтын» той сайты телефонда"></div></div>
+    <p class="scroll">↓ ТӨМЕН АЙНАЛДЫРЫҢЫЗ</p>
+  </div>
+</header>
+
+<section><div class="wrap">
+  <p class="eyebrow rv">Қалай жұмыс істейміз</p>
+  <h2 class="rv">Төрт қадам, артық әуре жоқ</h2>
+  <div class="steps">
+    <div class="step rv"><b>01</b><h3>Жазасыз</h3><p>WhatsApp-қа не керегін бір-екі сөзбен жазасыз.</p></div>
+    <div class="step rv"><b>02</b><h3>Нақтылаймыз</h3><p>Баға мен мерзімді айтамыз, жетпейтінін бір хабарламада сұраймыз.</p></div>
+    <div class="step rv"><b>03</b><h3>Жасаймыз</h3><p>Жұмысты сол бағыттың маманы орындайды.</p></div>
+    <div class="step last rv"><b>04</b><h3>Тексеріп береміз</h3><p>Сапа бөлімі әр есім мен күнді тапсырыспен салыстырады.</p></div>
+  </div>
+</div></section>
+
+<section class="svc"><div class="wrap inner">
+  <div>
+    <div class="photo rv"><img src="img/toi.jpg" alt="" loading="lazy"><span class="tag">💍 ТОЙҒА ШАҚЫРУ САЙТЫ</span></div>
+    <h2 class="rv">Бір сілтеме, барлық ақпарат</h2>
+    <div class="ba">
+      <div class="box before rv"><span class="pill">БҰРЫН</span><p>Қағаз шақыруды әр қонаққа апарасыз, «мейрамхана қайда?» деп қайта сұрайды, кім келетіні белгісіз.</p></div>
+      <div class="box after rv"><span class="pill">ЕНДІ</span><p>Сілтемені WhatsApp-қа жібересіз: 2GIS картасы, бағдарлама, санап тұрған сағат, қонақ «келемін» деп сайттан жауап береді.</p></div>
+    </div>
+    <p class="note rv">Екі дайын стиль · қазақша және орысша · QR-код</p>
+  </div>
+  <div class="phones rv" style="justify-content:center"><div class="phone"><img src="img/klassika.jpg" alt="«Классика-алтын» той сайты" loading="lazy"></div><div class="phone"><img src="img/qazaqy.jpg" alt="«Қазақы» той сайты" loading="lazy"></div></div>
+</div></section>
+
+<section class="svc"><div class="wrap inner">
+  <div>
+    <div class="photo rv"><img src="img/video.jpg" alt="" loading="lazy"><span class="tag">🎬 ВИДЕО ЖӘНЕ REELS</span></div>
+    <h2 class="rv">Фотолар жатпасын, сөйлесін</h2>
+    <div class="ba">
+      <div class="box before rv"><span class="pill">БҰРЫН</span><p>Жүздеген фото телефонда жатыр, шақыру жай мәтінмен кетеді, бизнес парақшасы бос.</p></div>
+      <div class="box after rv"><span class="pill">ЕНДІ</span><p>30–60 секундтық тік видео: есімдер, күні, орны анық, титр мен анимация, су белгісіз.</p></div>
+    </div>
+  </div>
+  <div class="vphone rv"><div class="play"></div><b>Ерсұлтан<br>&amp; Аружан</b><small>Құдалық · 18.09.2027</small><div class="tl"></div></div>
+</div></section>
+
+<section class="svc"><div class="wrap inner">
+  <div>
+    <div class="photo rv"><img src="img/prez.jpg" alt="" loading="lazy"><span class="tag">📊 ПРЕЗЕНТАЦИЯ ДИЗАЙНЫ</span></div>
+    <h2 class="rv">Тыңдаушы оқымайды, көреді</h2>
+    <div class="ba">
+      <div class="box before rv"><span class="pill">БҰРЫН</span><p>Бір слайдта 15 жол мәтін, әр слайд әртүрлі түсте, сандар кестеде жоғалады.</p></div>
+      <div class="box after rv"><span class="pill">ЕНДІ</span><p>Бір слайд, бір ой: ірі қаріп, бір палитра, сандар диаграммада. PowerPoint пен PDF, Canva.</p></div>
+    </div>
+  </div>
+  <div class="rv">
+    <div class="box before" style="margin-top:22px"><span class="pill">ГОСТ РӘСІМДЕУ</span><p style="color:var(--body)">Есеп, курстық, диплом: бірдей шеттер, автоматты мазмұны мен беттеу, әдебиеттер МЕМСТ 7.1. Мазмұнға тиіспейміз.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="svc"><div class="photo rv"><img src="img/diplom.jpg" alt="" loading="lazy"><span class="tag">🎓 СТУДЕНТТЕРГЕ</span></div></div>
+  <h2 class="rv">Дипломға көмек: жазғаның өзіңдікі</h2>
+  <div class="packs">
+    <div class="pack rv"><h3>📘 Рәсімдеу</h3><ul><li>МЕМСТ немесе ЖОО талабы</li><li>Автоматты мазмұны, беттеу</li><li>Әдебиеттер тізімі</li></ul></div>
+    <div class="pack rv"><h3>📊 Қорғау</h3><ul><li>Рәсімдеудің бәрі</li><li>Қорғау презентациясы</li><li>Баяндама жоспары</li></ul></div>
+    <div class="pack best rv"><h3>🎓 Толық дайындық</h3><ul><li>Қорғаудың бәрі</li><li>Ықтимал сұрақтар мен жауап жоспары</li><li>Сынақ қорғау, кодқа ревью</li></ul></div>
+  </div>
+  <p class="honest rv">Жұмысты сенің орныңа жазбаймыз. Мазмұнға тиіспей безендіреміз және өз жұмысыңды сенімді қорғауға дайындаймыз.</p>
+</div></section>
+
+<section class="svc"><div class="wrap inner">
+  <div>
+    <p class="eyebrow rv">💻 Бизнеске сайт пен бот</p>
+    <h2 class="rv">Клиент сізді тапсын</h2>
+    <div class="ba">
+      <div class="box before rv"><span class="pill">БҰРЫН</span><p>Ақпарат тек Instagram-да, бір сұраққа күнде жауап бересіз, тапсырыс чатта жоғалады.</p></div>
+      <div class="box after rv"><span class="pill">ЕНДІ</span><p>Лендинг, визитка немесе каталог сайт және жиі сұрақтарға жауап беретін Telegram немесе ЖИ чат-бот.</p></div>
+    </div>
+  </div>
+  <div class="rv"><div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="img/landing.jpg" alt="«Дала» кофеханасына арналған үлгі лендинг" loading="lazy"></div><p class="cap">Үлгі жоба: <b>«Дала» кофеханасына лендинг</b></p></div>
+</div></section>
+
+<section class="svc"><div class="wrap inner">
+  <div>
+    <div class="photo rv"><img src="img/dizajn.jpg" alt="" loading="lazy"><span class="tag">🎨 ДИЗАЙН ЖӘНЕ ЖИ-СУРЕТ</span></div>
+    <h2 class="rv">Бір қарағанда түсінікті жарнама</h2>
+    <div class="ba">
+      <div class="box before rv"><span class="pill">БҰРЫН</span><p>Мәтін көп, ешкім оқымайды, түс пен қаріп әр постта басқа.</p></div>
+      <div class="box after rv"><span class="pill">ЕНДІ</span><p>Бір стильдегі постер, пост, сторис, логотип, визитка. Таңдау үшін 2–3 нұсқа.</p></div>
+    </div>
+  </div>
+  <div class="rv"><div class="shot"><img src="img/postar.jpg" alt="«Дала» кофеханасына үш Instagram посты" loading="lazy"></div><p class="cap">Үлгі жоба: <b>Instagram посттары</b></p></div>
+</div></section>
+
+<section class="svc"><div class="wrap inner">
+  <div>
+    <p class="eyebrow rv">📈 Excel · ✍️ Мәтін · 🌐 Аударма</p>
+    <h2 class="rv">Сандар өзі есептесін, сөз дұрыс болсын</h2>
+    <div class="list">
+      <div class="li rv"><span>✓</span>Бизнеске кесте, формула, дашборд: табыс, қойма, клиент базасы</div>
+      <div class="li rv"><span>✓</span>Instagram посттары, блог, сайт мәтіндері, той шақыру мәтіні</div>
+      <div class="li rv"><span>✓</span>Қазақша, орысша, ағылшынша аударма, файлдың пішімі сақталады</div>
+    </div>
+  </div>
+  <div class="rv"><div class="shot"><img src="img/dashboard.jpg" alt="Кофеханаға арналған үлгі сату дашборды" loading="lazy"></div><p class="cap">Үлгі жоба: <b>сату дашборды</b> · үлгі деректер</p></div>
+</div></section>
+
+<section><div class="wrap">
+  <p class="eyebrow rv">Портфолио</p>
+  <h2 class="rv">Жұмыстарымыздан үлгілер</h2>
+  <div class="grid">
+    <div class="tile wide rv"><img src="img/landing.jpg" alt="Үлгі лендинг" loading="lazy"><em>💻 Лендинг</em></div>
+    <div class="tile rv"><img src="img/qazaqy.jpg" alt="«Қазақы» той сайты" loading="lazy" style="aspect-ratio:1/1.4"><em>💍 Той сайты</em></div>
+    <div class="tile rv"><img src="img/poster.jpg" alt="DZ жарнама постері" loading="lazy" style="aspect-ratio:1/1.4"><em>🎨 Постер</em></div>
+    <div class="tile wide rv"><img src="img/dashboard.jpg" alt="Үлгі дашборд" loading="lazy"><em>📈 Дашборд</em></div>
+  </div>
+  <p class="note rv">«Дала» — көрсетуге арналған үлгі бренд. Той сайттары мен постер — біздің нақты шаблондарымыз.</p>
+</div></section>
+
+<section id="github"><div class="wrap">
+  <p class="eyebrow rv">GitHub</p>
+  <h2 class="rv">Бағдарламалау жобаларымыз</h2>
+  <p class="lead rv">Код ашық: әр жобаның бастапқы кодын GitHub-та көруге болады.</p>
+  <div class="gh-head rv"><a href="https://github.com/zharkynulydaniyar-lab" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.8 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>github.com/zharkynulydaniyar-lab</a></div>
+  <div class="repos" id="repos"></div>
+  <p class="gh-src" id="ghsrc"></p>
+</div></section>
+
+<section class="light"><div class="wrap">
+  <p class="eyebrow rv">✅ Сапа бөлімі</p>
+  <h2 class="rv">Сізге берер алдында тексереміз</h2>
+  <div class="list">
+    <div class="li rv"><span>1</span>Есімдер, күн, мекенжай тапсырыспен дәлме-дәл салыстырылады</div>
+    <div class="li rv"><span>2</span>Сайт телефон экранында ашылып, батырмалары тексеріледі</div>
+    <div class="li rv"><span>3</span>Қазақ әріптері мен емле қаралады</div>
+    <div class="li rv"><span>4</span>Видео, презентация, құжат бастан-аяқ қаралады</div>
+  </div>
+  <p class="quote rv">«Шақырудағы бір қате сан қонақты басқа күнге шақырып қоюы мүмкін.»</p>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <p class="eyebrow rv">Байланыс</p>
+  <h2 class="rv">Не керегін жазыңыз, қалғанын өзіміз нақтылаймыз</h2>
+  <p class="big rv">+7 707 042 28 55</p>
+  <a class="btn rv" href="https://wa.me/77070422855?text=%D0%A1%D3%99%D0%BB%D0%B5%D0%BC%D0%B5%D1%82%D1%81%D1%96%D0%B7%20%D0%B1%D0%B5!%20DZ%20%D2%9B%D1%8B%D0%B7%D0%BC%D0%B5%D1%82%D1%96%20%D0%BA%D0%B5%D1%80%D0%B5%D0%BA%20%D0%B5%D0%B4%D1%96."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2s.2-1.1.1-1.2-.2-.1-.4-.2z"/></svg>WhatsApp-қа жазу</a>
+</div></section>
+
+<footer>DZ | Цифрлық шешімдер · фотолар: Unsplash</footer>
+
+<div class="sticky" id="sticky"><a class="btn" href="https://wa.me/77070422855?text=%D0%A1%D3%99%D0%BB%D0%B5%D0%BC%D0%B5%D1%82%D1%81%D1%96%D0%B7%20%D0%B1%D0%B5!%20DZ%20%D2%9B%D1%8B%D0%B7%D0%BC%D0%B5%D1%82%D1%96%20%D0%BA%D0%B5%D1%80%D0%B5%D0%BA%20%D0%B5%D0%B4%D1%96."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2s.2-1.1.1-1.2-.2-.1-.4-.2z"/></svg>WhatsApp-қа жазу</a></div>
+
+<script>
+// ===== GitHub жобалары: GitHub-тан тікелей алынады, болмаса төмендегі сақтық тізім =====
+const GH_USER = "zharkynulydaniyar-lab";
+// Қазақша сипаттама мен сурет (GitHub-тағы сипаттаманың орнына көрсетіледі). Жаңа жоба қоссаңыз — осында бір жол жазыңыз.
+const GH_EXTRA = {
+  "zharkynulydaniyar-lab.github.io": { title: "Жеке түйіндеме сайты", text: "Үш тілді (қазақша, орысша, ағылшынша) резюме сайты, PDF жүктеу мүмкіндігімен.", img: "img/gh-resume.jpg" },
+  "NOVA_QALDYQ": { title: "Qaldyq — тамақ қалдығын есепке алу", text: "Кампустағы тамақ қалдығын тіркеу және талдау жүйесі. NOVA командасы, ATU Smart Food Industries. Қазақша және орысша интерфейс." },
+  "NOVA": { title: "NOVA — хакатон жобасы", text: "Хакатонға арналған командалық жоба." },
+  "AISANA": { title: "AISANA" }
+};
+const GH_FALLBACK = [
+  { name: "zharkynulydaniyar-lab.github.io", html_url: "https://github.com/zharkynulydaniyar-lab/zharkynulydaniyar-lab.github.io", homepage: "https://zharkynulydaniyar-lab.github.io/", language: "JavaScript", updated_at: "2026-12-11T18:35:59Z", fork: false },
+  { name: "NOVA_QALDYQ", html_url: "https://github.com/zharkynulydaniyar-lab/NOVA_QALDYQ", homepage: "", language: "HTML", updated_at: "2026-11-12T14:48:30Z", fork: false },
+  { name: "NOVA", html_url: "https://github.com/zharkynulydaniyar-lab/NOVA", homepage: "", language: "", updated_at: "2026-11-12T05:37:07Z", fork: false },
+  { name: "AISANA", html_url: "https://github.com/zharkynulydaniyar-lab/AISANA", homepage: "", language: "", updated_at: "2026-11-04T10:28:52Z", fork: false }
+];
+const LANG_COLOR = { JavaScript:"#F1E05A", HTML:"#E34C26", CSS:"#563D7C", Python:"#3572A5", TypeScript:"#3178C6", Java:"#B07219" };
+const MONTHS = ["қаңтар","ақпан","наурыз","сәуір","мамыр","маусым","шілде","тамыз","қыркүйек","қазан","қараша","желтоқсан"];
+const escH = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const safeUrl = u => /^https:\/\//.test(u || "") ? u : "";
+function renderRepos(list, live){
+  const box = document.getElementById("repos");
+  box.innerHTML = list.filter(r => !r.fork).map(r => {
+    const x = GH_EXTRA[r.name] || {}, d = new Date(r.updated_at);
+    const text = x.text || r.description || "";
+    const home = safeUrl(r.homepage) || (r.has_pages ? `https://${GH_USER}.github.io/${r.name === GH_USER + ".github.io" ? "" : r.name + "/"}` : "");
+    return `<article class="repo">
+      ${x.img ? `<div class="thumb"><img src="${escH(x.img)}" alt="${escH(x.title || r.name)} сайтының басты беті" loading="lazy"></div>` : ""}
+      <div class="body">
+        <h3>${escH(x.title || r.name)}</h3>
+        ${text ? `<p>${escH(text)}</p>` : ""}
+        <div class="meta">${r.language ? `<span><i style="background:${LANG_COLOR[r.language] || "#94A3B8"}"></i>${escH(r.language)}</span>` : ""}<span>Жаңартылды: ${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}</span></div>
+        <div class="links">${home ? `<a class="live" href="${escH(home)}" target="_blank" rel="noopener">Сайтты ашу ↗</a>` : ""}<a href="${escH(safeUrl(r.html_url))}" target="_blank" rel="noopener">Кодты көру</a></div>
+      </div></article>`;
+  }).join("");
+  document.getElementById("ghsrc").textContent = live ? "Тізім GitHub-тан тікелей алынды." : "Тізім сақталған нұсқадан көрсетілді.";
+}
+renderRepos(GH_FALLBACK, false);
+fetch(`https://api.github.com/users/${GH_USER}/repos?per_page=100&sort=updated`)
+  .then(r => r.ok ? r.json() : Promise.reject(r.status))
+  .then(list => { if (Array.isArray(list) && list.length) renderRepos(list, true); })
+  .catch(() => {});
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+// Байланыс бөлімінде тұрақты батырманы жасыру
+const st=document.getElementById('sticky');
+new IntersectionObserver(es=>st.classList.toggle('hide',es[0].isIntersecting),{threshold:.2}).observe(document.getElementById('contact'));
+</script>
+</body>
+</html>
